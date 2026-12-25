@@ -1,5 +1,10 @@
-# Re4QuadNewAge
-Re4 Quad Extreme Editor [NewAge] - The best Re4 editor
+# New versions in: [RE4QuadUltimateEditor](https://github.com/JADERLINK/RE4QuadUltimateEditor)
+
+### Conditions for forks
+
+Forks are welcome; however, I ask that you rename your repository to RE4Quad&lt;your_username&gt;. If you intend to release a version to the public, please also change the name of the executable and the program's internal name. You can also use any name, provided you don't use Re4Quad, Re4QuadEditor, RE4QuadUltimateEditor, or Re4QuadExtremeEditor. This is to ensure that the original version can be distinguished from any forks. Thank you for your understanding.
+
+## Re4QuadNewAge
 
 ![](https://i.imgur.com/WvuAgHi.png)
 
